@@ -1,0 +1,1 @@
+{"rules":["readability","visual-coherence","iconography","hierarchy","density","responsive","states","accessibility","content","theme","motion","micro-interactions"],"gates":["design-review","implementation-review","visual-qa","browser-qa","accessibility-qa"]}

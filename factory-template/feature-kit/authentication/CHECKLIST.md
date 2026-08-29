@@ -1,0 +1,12 @@
+# authentication verification checklist
+- [ ] Requirements mapped
+- [ ] Data/API contract
+- [ ] UI states
+- [ ] Responsive behavior
+- [ ] Accessibility
+- [ ] Authorization/security where relevant
+- [ ] Unit/integration tests where relevant
+- [ ] E2E for critical flow
+- [ ] Browser QA
+- [ ] Documentation updated
+- [ ] No known blocking defect

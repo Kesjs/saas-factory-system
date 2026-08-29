@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+/*
+  Tokens neutres par défaut — c'est le point de départ technique, PAS la
+  direction visuelle du produit. Chaque nouveau projet doit repasser par
+  DESIGN.md (Phase 11-12 du SaaS Factory System) pour définir sa vraie
+  palette/typo, puis remplacer ces valeurs. Ne jamais laisser un produit
+  final avec ces couleurs neutres par défaut.
+*/
+
+:root {
+  --bg-canvas: #FAFAFA;
+  --bg-surface: #FFFFFF;
+  --bg-subtle: #F4F4F5;
+  --text-primary: #18181B;
+  --text-secondary: #52525B;
+  --text-muted: #71717A;
+  --border-default: #E4E4E7;
+  --brand-primary: #18181B;
+  --brand-hover: #27272A;
+  --success: #16A34A;
+  --warning: #D97706;
+  --danger: #DC2626;
+  --info: #2563EB;
+}
+
+.dark {
+  --bg-canvas: #09090B;
+  --bg-surface: #18181B;
+  --bg-subtle: #27272A;
+  --text-primary: #FAFAFA;
+  --text-secondary: #A1A1AA;
+  --text-muted: #71717A;
+  --border-default: #3F3F46;
+  --brand-primary: #FAFAFA;
+  --brand-hover: #E4E4E7;
+}
+
+body {
+  background: var(--bg-canvas);
+  color: var(--text-primary);
+}
